@@ -9,3 +9,4 @@ Su propósito es asistir a los estudiantes que inician en la construcción de  a
 **La Estructura Repetitiva Para (For)** Es una estructura repetitiva que se emplea cuando se conoce cuantos giros debe realizar el ciclo.
 
 **Ejemplo:**
+
