@@ -10,3 +10,20 @@ Su propósito es asistir a los estudiantes que inician en la construcción de  a
 
 **Ejemplo:**
 
+1 **Algoritmo** Angulo
+
+2..........**Escribir** "Ingrese el valor del angulo"
+
+3..........**leer** angulo;
+
+4..........**si** (angulo=90) **entonces**
+
+5..................**Escribir** "El angulo es un angulo recto""
+
+6..........**Sino**
+
+7...................**Escribir** "El angulo no es un angulo recto"
+
+8..........**FinSi**
+
+9 **FinAlgoritmo**
