@@ -27,3 +27,7 @@ Su propósito es asistir a los estudiantes que inician en la construcción de  a
 8..........**FinSi**
 
 9 **FinAlgoritmo**
+
+**Bibliografia:**
+
+https://es.wikipedia.org/wiki/PSeInt
