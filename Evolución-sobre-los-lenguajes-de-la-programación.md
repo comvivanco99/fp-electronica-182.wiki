@@ -20,3 +20,8 @@ Aquí tenemos algunos lenguajes de la programación en orden de evolución:
 -	Ruby 1993 
 -	PHP, Java Script y Java 1995
 
+**Bibliográficas:**
+
+https://prezi.com/n-3cpw9u2ps2/evolucion-de-los-lenguajes-de-programacion/
+
+https://www.preceden.com/timelines/310321-evoluci-n-de-los-lenguajes-de-programacion
