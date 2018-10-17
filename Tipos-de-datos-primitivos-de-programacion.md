@@ -18,3 +18,8 @@ Los tipos **estructurados** son agrupaciones de datos primitivos manipuladas med
 
 **Apuntadores** Los apuntadores son un tipo de datos que permite procesar datos, los computadores necesitan almacenarlos en su memoria. Los programas suelen indicar parte de la memoria que requieren antes de iniciar su ejecución usando variables. Consisten en direcciones a posiciones de memoria, le entrega un apuntador o dirección a la sección de memoria asignada. Posteriormente el programa puede usar el apuntador para «llegar» a la memoria asignada y almacenar datos en ella o para recuperar datos que ha almacenado previamente. Son muy útiles porque permiten compartir información fácilmente entre diferentes secciones de un programa y crear estructuras de datos complejas.
 
+
+**Bibliografia:**
+
+https://es.wikiversity.org/wiki/Fundamentos_de_programaci%C3%B3n/Tipos_de_datos_primitivos
+
